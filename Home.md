@@ -4,7 +4,6 @@ Here you will find documentation for the sample ARM templates to deploy the Palo
 
 ## VM-series - simple template
 
-- [deployment topology](vm-simple-topo.md)
 - [configuration parameters](vm-simple-config-params.md)
 
 ## VM-series NAT + web server + database server
