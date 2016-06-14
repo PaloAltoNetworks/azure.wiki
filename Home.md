@@ -4,12 +4,12 @@ Here you will find documentation for the sample ARM templates to deploy the Palo
 
 ## VM-series - simple template
 
-- [configuration parameters](vm-simple-config-params.md)
+- [configuration parameters](VM-series-Simple-parameters)
 
 ## VM-series NAT + web server + database server
 
-- [deployment topology](vm-nat-webdb-topo.md)
-- [configuration parameters](vm-nat-webdb-config-params.md)
+- [deployment topology](VM-series-WebApp-topo)
+- [configuration parameters](VM-series-WebApp-sample)
 
 ## Standalone NAT configuration
 
