@@ -17,5 +17,5 @@ as of this writing (13-jun, 2016) azure currently supports a single public IP ad
 
 ## Additional Resources
 
-- [ARM best practics](https://github.com/Azure/azure-quickstart-templates/blob/master/1-CONTRIBUTION-GUIDE/best-practices.md)
+- [ARM best practices](https://github.com/Azure/azure-quickstart-templates/blob/master/1-CONTRIBUTION-GUIDE/best-practices.md)
 - [VM-series technical documentation 7.1](https://www.paloaltonetworks.com/documentation/71/virtualization)
