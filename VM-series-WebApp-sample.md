@@ -41,7 +41,6 @@ the following configuration parameters are configurable within the `azureDeploy.
 
 **Required:** yes  
 **Example:** `jdoevmseries01`  
-**Description:**  
 
 ``` json
 "userImageStorageAccountName": {
@@ -51,7 +50,7 @@ the following configuration parameters are configurable within the `azureDeploy.
 
 ### dnsNameForFwPublicIP
 
-**Required:** yes
+**Required:** yes  
 **Example:** `jdoevmseries01-fw-ext`  
 ``` json
 "dnsNameForFwPublicIP": {
@@ -61,8 +60,9 @@ the following configuration parameters are configurable within the `azureDeploy.
 
 ### dnsNameForNATPublicIP
 
-**Required:** yes
+**Required:** yes  
 **Example:** `jdoevmseries01-nat-ext`  
+
 ``` json
 "dnsNameForNATPublicIP": {
   "value": "<Globally unique lowercase name for NAT VM>"
@@ -73,7 +73,7 @@ the following configuration parameters are configurable within the `azureDeploy.
 
 **Required:** yes  
 **Example:** `panw-vfw-71x`  
-*Description:**  
+**Description:**  this will be the name of the VM-series firewall in the Azure portal.  visible in either the resource manager or virtual machines tabs.
 
 ``` json
 "fwVmName": {
@@ -83,9 +83,19 @@ the following configuration parameters are configurable within the `azureDeploy.
 
 ### fwVmSize
 
-**Required:** yes
+**Required:** yes  
 **Example:**  
-**Description:**  
+**Description:**  Azure VM specification.  valid VMs for the VM-series firewall are as follows.
+
+- Standard_A1
+- Standard_A2
+- Standard_A3
+- Standard_A4
+- Standard_D1
+- Standard_D2
+- Standard_D3
+- Standard_D4
+
 
 ``` json
 "fwVmSize": {
@@ -96,9 +106,10 @@ the following configuration parameters are configurable within the `azureDeploy.
 ### fromGatewayLogin
 
 **Required:** yes  
-**Example:** `192.0.2.1`  
-** Notes:**  
-this parameter specifies the source address for administrative access to the VM-series firewall. if you do not want to restrict this access you may use a value of `*`, however, it is recommended that you restrict access to this interface.
+**Example:** `192.0.2.1` or `192.0.2.0/24`    
+**Description:** IPv4 address or prefix range specified using CIDR notation specifying the source address for access to the management interface of the VM-series firewall.  
+**Note(s):**  
+if you do not want to restrict this access you may use a value of `*`, however, it is recommended that you restrict access to this interface to known management address ranges.
 
 ``` json
 "fromGatewayLogin": {
@@ -110,6 +121,7 @@ this parameter specifies the source address for administrative access to the VM-
 
 **Required:** yes  
 **Example:** `192.168`  
+**Description:** IPv4 prefix used to specify the address blocks used in the sample topology.  
 **Note(s):**  
 the following value corresponds to the subnets which have been allocated for the sample topology.  you may use this value or modify this at your discretion.
 
