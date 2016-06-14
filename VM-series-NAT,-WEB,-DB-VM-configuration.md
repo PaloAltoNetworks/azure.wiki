@@ -1,9 +1,11 @@
-# ARM template config parameters
-
 ## overview
 
+this sample template demonstrates the use of a Palo Alto Networks virtualized firewall appliance in conjunction with a standalone NAT VM for the **untrust** interface as well as a web server and a DB server each on separate networks with the associated User Defined Routes (UDRs) to manage traffic flow.
 
 ## parameters
+
+the following configuration parameters are configurable within the `azureDeploy.parameters.json` file.
+
 ### adminUsername
 
 
