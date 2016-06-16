@@ -22,7 +22,7 @@ the following configuration parameters are configurable within the `azureDeploy.
 
 ### adminPassword
 
-**Required:** yes  
+**Required:** required if not using ssh-key
 **Example:** `Th!5s4mpl3st1nx`  
 **Description:** The supplied password must be between 6-72 characters long and must satisfy at least 3 of password complexity requirements from the following:
 
@@ -36,6 +36,26 @@ the following configuration parameters are configurable within the `azureDeploy.
     "value": "<Password for all VMs>"
 },
 ```
+
+### sshKeyData
+
+**Required:** yes, if using ssh public-key authentication  
+**Example:** see below  
+**Description:**
+
+this parameter should be used in conjunction with the associated ssh key template(s).  the `GEN-SSH-PUB-KEY` placeholder in the template is for testing with the azure travis CI system.  if you are utilizing ssh public key authentication for the VMs in this template you will need to generate a key pair and insert the public key contents in here.
+
+additional info can be found at the following location:
+- https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-ssh-from-linux/
+
+``` json
+"sshKeyData": {
+  "value": "ssh-rsa examplezaC1yc2EAAAADAQABAAABAQCt0Tnp9jYk1zwLMn7XAgz5k4+2tag3aOA5YKkyxEDxhEjsGuZG/0jh+vln2pWG4pkyPyrS+zp4EtYUeKfe1NmBUN3JaifYKFPpcp8m4zk24NKop5e88Oh6KeWjhSX/r5D/kpR1EZawymqRO0Uk5k+v4KL5r0f3Q/05lFFTcobWdl7zXld1gmyNl/1O7dgRwhATHUxTYMuSIoExA6dMueXX7doWDG/NoxOyF5dzjUUoI4PX4eLIlwHKCqy48wLVdsEA18w9oix4OXldRFCZ7DB3nnuZZmrCWmuMedXjw5Eg6CjrWYPwYmWvnF67ojhqXN3IecuQ7meFrOMe/exampleRR jdoe@hostname"
+},
+```
+
+
+
 
 ### userImageStorageAccountName
 
